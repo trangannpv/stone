@@ -1,0 +1,12 @@
+{
+  "name": "Tràng An Stone",
+  "short_name": "Tràng An Stone",
+  "description": "Đá tự nhiên từ mỏ đến công trình",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f3ec",
+  "theme_color": "#10110f",
+  "icons": [
+    { "src": "assets/images/logo-mark.webp", "sizes": "400x400", "type": "image/webp", "purpose": "any maskable" }
+  ]
+}

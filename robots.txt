@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trangannpv.github.io/stone/sitemap.xml
